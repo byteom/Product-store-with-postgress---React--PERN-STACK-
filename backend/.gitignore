@@ -1,0 +1,9 @@
+node_modules
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+.env
+backend/.env
+node_modules
+.DS_Store
+npm-debug.log
+yarn-error.log
