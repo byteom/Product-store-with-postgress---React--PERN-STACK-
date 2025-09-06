@@ -3,6 +3,7 @@ import dotenv from "dotenv";
 import helmet from "helmet";
 import morgan from "morgan";
 import cors from "cors";
+import productRoutes from "./routes/productRoutes.js";
 
 dotenv.config();
 
@@ -14,11 +15,9 @@ app.use(express.json()); // express.json() is a built-in middleware function in 
 
 app.use(cors()); // Enable CORS for all routes
 
-// Test route
-app.get("/test", (req, res) => {
+//routers
 
-  res.send("Hello, World!");
-});
+app.use("/api/products", productRoutes);
 
 
 
